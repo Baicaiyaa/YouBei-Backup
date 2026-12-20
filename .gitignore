@@ -1,0 +1,36 @@
+# ---- 签名密钥 / 作者密钥：绝不入库 ----
+LICENSE_SECRET.key
+AUTHOR.key
+*.key
+
+# ---- PyInstaller 构建产物（约 300MB，非源码） ----
+build/
+dist/
+build_share/
+dist_share/
+*.exe
+*.toc
+*.pyz
+*.pkg
+*.zip
+*.pyc
+
+# ---- Python 缓存 ----
+__pycache__/
+*.py[cod]
+
+# ---- 本地运行数据与日志（含个人任务配置） ----
+*.db
+*.log
+config.json
+YouBeiData/
+AnXinBackup/
+
+# ---- 界面截图（体积大且非源码） ----
+tests/shots/
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
